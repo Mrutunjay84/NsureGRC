@@ -80,7 +80,7 @@ exceptiongroup==1.2.2
     # via semgrep
 face==26.0.1
     # via glom
-filelock==4.2.4
+filelock==4.3.0
     # via cachecontrol
 glom==25.12.0
     # via semgrep
