@@ -265,7 +265,7 @@ semantic-version==2.10.0
 semgrep==1.181.0
 sortedcontainers==2.4.0
     # via cyclonedx-python-lib
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 sse-starlette==3.5.0
     # via mcp
